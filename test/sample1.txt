@@ -1,0 +1,4 @@
+Sample text // this is a comment
+Another line with number 123
+/* multiline
+comment */
